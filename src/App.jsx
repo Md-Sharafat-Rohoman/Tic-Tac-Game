@@ -76,10 +76,10 @@ export default function Game() {
     setCurrentMove(nextHistory.length - 1)
   }
 
-  function jumpTo(move) {
-    setCurrentMove(move);
-    setXIsNext(move % 2 === 0);
-  }
+  function jumpTo(nextMove) {
+  setCurrentMove(nextMove);
+  setXIsNext(nextMove % 2 === 0);
+}
 
   const moves = history.map((squares, move) => {
     let description;
